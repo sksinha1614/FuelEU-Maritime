@@ -1,0 +1,2 @@
+export const TARGET_GHG_INTENSITY_2025 = 89.3368;
+export const REFERENCE_GHG_INTENSITY = 91.16;
